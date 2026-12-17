@@ -1,10 +1,19 @@
-# Hi, I'm Abdulxofiz 👋
+# scam-check
 
-I'm learning to build AI agent skills: small text instructions that help with everyday problems.
+An AI agent skill that helps you check a suspicious message before you click, pay or reply. Any language. No code, no installs, one text file.
 
-## Project
-- [scam-check](https://github.com/AbdulxofizCoder/scam-check): check a suspicious message before you click, pay or reply
+## Try it
+Add the `scam-check` folder to your agent's skills, then ask:
 
-## About
-- 📍 Tashkent, Uzbekistan
-- 🗣️ Uzbek, Russian, English
+> Is this real? "Your parcel is held. Pay a small fee here today or it will be returned."
+
+## What you get
+A verdict, the reasons, what to do now and how to verify it yourself.
+
+This skill gives guidance, not a guarantee.
+
+---
+
+**По-русски:** скил помогает проверить подозрительное сообщение до того, как нажать, заплатить или ответить. Работает на любом языке.
+
+**O'zbekcha:** skil shubhali xabarni bosishdan, pul to'lashdan yoki javob berishdan oldin tekshirishga yordam beradi.
